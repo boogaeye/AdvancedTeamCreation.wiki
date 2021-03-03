@@ -22,6 +22,7 @@ SpawnTypes:
 `-` NineTailedFox
 
 #this defines where this team can spawn for example this default config allows both so this team can spawn with the MTF helicopter and the Chaos car
+
 TeamLeaders: Anomalies #Not Fully Implemented but sets what team wins when no Enemies are left
 
 
