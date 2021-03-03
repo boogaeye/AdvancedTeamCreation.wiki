@@ -1,6 +1,9 @@
 Welcome to the AdvancedTeamSpawning wiki!
+
 This page if for config explanations
+
 Team Config:
+
 null values arent defined normally and **have** to be defined by config in order for it to work correctly
 
 Config node | Default Value | Explanation
