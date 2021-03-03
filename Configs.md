@@ -10,8 +10,11 @@ Subclasses: null #is a list always starting off with a - Name     we will talk a
 Friendlys: null #Sets who this team cant hurt as they are teamed
 Enemies: null #not completely implemented yet but you would define teams to stop the round from restarting if this team existed with the current team
 SpawnTypes:
-- ChaosInsurgancy
-- NineTailedFox
+
+`-` ChaosInsurgancy
+
+`-` NineTailedFox
+
 #this defines where this team can spawn for example this default config allows both so this team can spawn with the MTF helicopter and the Chaos car
 TeamLeaders: Anomalies #Not Fully Implemented but sets what team wins when no Enemies are left
 
