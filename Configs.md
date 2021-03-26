@@ -8,7 +8,7 @@ null values arent defined normally and **have** to be defined by config in order
 
 Config node | Default Value | Explanation
 
-Active: null #Sets if this team is active. people need the permission of ATS.bypassActivity to forceteam inactive teams
+Active: null #Sets if this team is active. people need the permission of ATC.bypass to forceteam inactive teams
 
 Name: null #this is the name of the team and this has to be set to all lowercase letters as if there are any uppercase letters it will break the respawning function and forceteam command
 
