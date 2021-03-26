@@ -1,6 +1,7 @@
 Welcome to the AdvancedTeamSpawning wiki!
 
 This page if for config explanations
+```yml
 
 Team Config:
 
@@ -20,9 +21,9 @@ Enemies: null #not completely implemented yet but you would define teams to stop
 
 SpawnTypes:
 
-`-` ChaosInsurgancy
+- ChaosInsurgancy
 
-`-` NineTailedFox
+- NineTailedFox
 
 #this defines where this team can spawn for example this default config allows both so this team can spawn with the MTF helicopter and the Chaos car
 
@@ -60,3 +61,5 @@ RoleHint: null #sets the hint for the player to let them know what their goal is
 
 NumOfAllowedPlayers: -1 #this is for the Teams config part for teams with multiple Subteams setting -1 will make it where the rest of the team is this subteam however if this is set to -1 and there are multiple subteams for this team its best to have this in the last part of the list
 #otherwise setting this number higher then 0 will allow the team resolver to figure out who is what and how many people is what
+
+```
