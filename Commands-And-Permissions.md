@@ -10,4 +10,14 @@ permission: ATC.forceteam & ATC.bypass
 teamsalive
 
 desc: tells all teams and players
+
+permission: ATC.teamsalive
+```
+----
+```yml
+team
+
+desc: tells your team
+
+permission: ATC.team
 ```
