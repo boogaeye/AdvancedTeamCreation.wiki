@@ -1,5 +1,3 @@
-Welcome to the AdvancedTeamSpawning wiki!
-
 ```yml
 
 advanced_team_creation:
