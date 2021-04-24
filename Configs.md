@@ -8,126 +8,13 @@ advanced_team_creation:
   allow1_player: false
   # allows friendly teams to hurt eachother no matter what hurts them
   friendly_fire: false
-  team_kill_broadcast: You got teamkilled report this to the admins if you dont think its an accident
-  killed_by_nonfriendly_player: You didnt get team killed you where probably killed by someone who looks like you but isnt
-  debug: true
+  # If enabled the RoleHint message will be displayed as a hint, else as a broadcast
+  use_hints: true
+  # Should display the description of the customitem when given?
+  display_description: false
+  debug: false
   # All team names have to be lowercase otherwise IT WILL NOT LET YOU SPAWN CORRECTLY!
   teams:
-  -
-  # sets if the teams active
-    active: true
-    # Sets the team name MUST be lowercase
-    name: serpentshand
-    # Defines subclasses of this team such as commander and rookie(tip: define commander first then Officer then rookie then ect...)
-    subclasses:
-    -
-    # Sets the Subclasses name
-      name: commander
-      # sets the subclasses HP
-      h_p: 100
-      # sets what this class has
-      inventory:
-      - GunProject90
-      - Radio
-      - Medkit
-      - Adrenaline
-      # Define the ids for custom items to be used(already defined REMOVE THESE CUSTOM IDS IF YOU DONT HAVE BoogasCustomItems Installed. you will have to redefine these!)
-      custom_item_ids:
-      - 9
-      # Define ammo so that this class has this ammo
-      ammo:
-        Nato9: 200
-      # Sets what this role is supposed to look like
-      model_role: Tutorial
-      # sets the role name on the playerlist to easily define who you are
-      role_name: Serpents Hand Commander
-      # What the Hint says for the role itself
-      role_hint: You are a commander of the serpents hand
-      # the amount of players that can be changed to this role when spawning
-      num_of_allowed_players: 1
-    -
-    # Sets the Subclasses name
-      name: officer
-      # sets the subclasses HP
-      h_p: 85
-      # sets what this class has
-      inventory:
-      - GunProject90
-      - Radio
-      - Medkit
-      # Define the ids for custom items to be used(already defined REMOVE THESE CUSTOM IDS IF YOU DONT HAVE BoogasCustomItems Installed. you will have to redefine these!)
-      custom_item_ids:
-      - 8
-      # Define ammo so that this class has this ammo
-      ammo:
-        Nato9: 200
-      # Sets what this role is supposed to look like
-      model_role: Tutorial
-      # sets the role name on the playerlist to easily define who you are
-      role_name: Serpents Hand Officer
-      # What the Hint says for the role itself
-      role_hint: You are an officer of the serpents hand
-      # the amount of players that can be changed to this role when spawning
-      num_of_allowed_players: 3
-    -
-    # Sets the Subclasses name
-      name: rookie
-      # sets the subclasses HP
-      h_p: 75
-      # sets what this class has
-      inventory:
-      - GunProject90
-      - Radio
-      - Medkit
-      # Define the ids for custom items to be used(already defined REMOVE THESE CUSTOM IDS IF YOU DONT HAVE BoogasCustomItems Installed. you will have to redefine these!)
-      custom_item_ids:
-      - 8
-      # Define ammo so that this class has this ammo
-      ammo:
-        Nato9: 200
-      # Sets what this role is supposed to look like
-      model_role: Tutorial
-      # sets the role name on the playerlist to easily define who you are
-      role_name: Serpents Hand
-      # What the Hint says for the role itself
-      role_hint: You are a rookie of the serpents hand
-      # the amount of players that can be changed to this role when spawning
-      num_of_allowed_players: -1
-    # String values of teams MUST be lowercase to define correctly. you can define Exiled teams too! this defines who cant hurt this team
-    friendlys:
-    - serpentshand
-    - scp
-    # String values MUST be lowercase to define correctly. this defines teams that if alive when this team wins will make the round a draw
-    neutral: []
-    # String values of teams MUST be lowercase to define correctly and you can use Exiled teams too. this ends the round when none of these teams are in the round when this team is active(This is requirements due to the fact that You wouldnt want Scientist to win when MTF is here to try helping them escape. plus requirements are also for which teams are enemies and cant allow them to win)
-    requirements:
-    - goc
-    - mtf
-    - cdp
-    - chi
-    - gru
-    - tta
-    - rsc
-    - tta
-    - opcf
-    - aes
-    # Defines where this team can spawn by default it can spawn as both Chaos and NineTailedFox spawn locations
-    spawn_types:
-    - ChaosInsurgency
-    - NineTailedFox
-    # defines who wins at the end of the round if the Enemies perameter is accepted
-    team_leaders: Anomalies
-    # Makes MTF cassie messages when this team spawns set it to nothing if you dont want an MTF cassie message
-    cassie_message_m_t_f_spawn: 
-    # Makes a Chaos cassie message when the team spawns
-    cassie_message_chaos_message: 
-    # set this to 0 to prevent the cassie announcement for chaos
-    cassie_message_chaos_announce_chance: 100
-    # Sets where this team spawns
-    spawn_location: Normal
-    color: green
-    # the chance this team will spawn if its been selected
-    chance: 95
   -
   # sets if the teams active
     active: true
@@ -145,8 +32,6 @@ advanced_team_creation:
       - KeycardNTFLieutenant
       - Radio
       - Medkit
-      # Define the ids for custom items to be used(already defined REMOVE THESE CUSTOM IDS IF YOU DONT HAVE BoogasCustomItems Installed. you will have to redefine these!)
-      custom_item_ids:
       - 5
       - 2
       - 2
@@ -156,11 +41,11 @@ advanced_team_creation:
         Nato762: 200
       # Sets what this role is supposed to look like
       model_role: ChaosInsurgency
-      # sets the role name on the playerlist to easily define who you are
+      # sets the role name on the player to easily define who you are
       role_name: <color=yellow>GOC</color>
-      # What the Hint says for the role itself
-      role_hint: You are the GOC
-      # the amount of players that can be changed to this role when spawning
+      # What message is displayed for the role itself
+      role_message: You are the GOC
+      # the amount of players that can be changed to this role when spawning setting this to -1 will make the rest of the players this Subteam
       num_of_allowed_players: -1
     # String values of teams MUST be lowercase to define correctly. you can define Exiled teams too! this defines who cant hurt this team
     friendlys:
@@ -172,7 +57,6 @@ advanced_team_creation:
     - gru
     # String values of teams MUST be lowercase to define correctly and you can use Exiled teams too. this ends the round when none of these teams are in the round when this team is active(This is requirements due to the fact that You wouldnt want Scientist to win when MTF is here to try helping them escape. plus requirements are also for which teams are enemies and cant allow them to win)
     requirements:
-    - serpentshand
     - scp
     - cdp
     - tta
@@ -182,7 +66,7 @@ advanced_team_creation:
     # Defines where this team can spawn by default it can spawn as both Chaos and NineTailedFox spawn locations
     spawn_types:
     - ChaosInsurgency
-    # defines who wins at the end of the round if the Enemies perameter is accepted
+    # defines who wins at the end of the round if the Requirements perameter is accepted
     team_leaders: FacilityForces
     # Makes MTF cassie messages when this team spawns set it to nothing if you dont want an MTF cassie message
     cassie_message_m_t_f_spawn: 
@@ -192,6 +76,10 @@ advanced_team_creation:
     cassie_message_chaos_announce_chance: 100
     # Sets where this team spawns
     spawn_location: Normal
+    # makes it where if this team is the latest spawn it will spawn the assigned escapees to this team if they are defined in this config
+    escape_change:
+    - Scientist
+    - DClass
     color: yellow
     # the chance this team will spawn if its been selected
     chance: 65
@@ -214,8 +102,6 @@ advanced_team_creation:
       - Adrenaline
       - WeaponManagerTablet
       - GrenadeFlash
-      # Define the ids for custom items to be used(already defined REMOVE THESE CUSTOM IDS IF YOU DONT HAVE BoogasCustomItems Installed. you will have to redefine these!)
-      custom_item_ids:
       - 7
       - 6
       # Define ammo so that this class has this ammo
@@ -223,11 +109,11 @@ advanced_team_creation:
         Nato762: 200
       # Sets what this role is supposed to look like
       model_role: FacilityGuard
-      # sets the role name on the playerlist to easily define who you are
+      # sets the role name on the player to easily define who you are
       role_name: <color=yellow>GRU</color>
-      # What the Hint says for the role itself
-      role_hint: ''
-      # the amount of players that can be changed to this role when spawning
+      # What message is displayed for the role itself
+      role_message: ''
+      # the amount of players that can be changed to this role when spawning setting this to -1 will make the rest of the players this Subteam
       num_of_allowed_players: -1
     # String values of teams MUST be lowercase to define correctly. you can define Exiled teams too! this defines who cant hurt this team
     friendlys:
@@ -240,7 +126,6 @@ advanced_team_creation:
     # String values of teams MUST be lowercase to define correctly and you can use Exiled teams too. this ends the round when none of these teams are in the round when this team is active(This is requirements due to the fact that You wouldnt want Scientist to win when MTF is here to try helping them escape. plus requirements are also for which teams are enemies and cant allow them to win)
     requirements:
     - scp
-    - serpentshand
     - tta
     - cdp
     - rsc
@@ -248,7 +133,7 @@ advanced_team_creation:
     # Defines where this team can spawn by default it can spawn as both Chaos and NineTailedFox spawn locations
     spawn_types:
     - NineTailedFox
-    # defines who wins at the end of the round if the Enemies perameter is accepted
+    # defines who wins at the end of the round if the Requirements perameter is accepted
     team_leaders: FacilityForces
     # Makes MTF cassie messages when this team spawns set it to nothing if you dont want an MTF cassie message
     cassie_message_m_t_f_spawn: .g5 .g5 the g r u has entered the facility. there are {SCP} scpsubjects
@@ -258,6 +143,10 @@ advanced_team_creation:
     cassie_message_chaos_announce_chance: 100
     # Sets where this team spawns
     spawn_location: Normal
+    # makes it where if this team is the latest spawn it will spawn the assigned escapees to this team if they are defined in this config
+    escape_change:
+    - Scientist
+    - DClass
     color: yellow
     # the chance this team will spawn if its been selected
     chance: 65
@@ -279,8 +168,6 @@ advanced_team_creation:
       - KeycardFacilityManager
       - Adrenaline
       - WeaponManagerTablet
-      # Define the ids for custom items to be used(already defined REMOVE THESE CUSTOM IDS IF YOU DONT HAVE BoogasCustomItems Installed. you will have to redefine these!)
-      custom_item_ids:
       - 0
       - 0
       # Define ammo so that this class has this ammo
@@ -288,14 +175,14 @@ advanced_team_creation:
         Nato9: 200
       # Sets what this role is supposed to look like
       model_role: NtfScientist
-      # sets the role name on the playerlist to easily define who you are
+      # sets the role name on the player to easily define who you are
       role_name: <color=red>TTA</color>
-      # What the Hint says for the role itself
-      role_hint: >-
+      # What message is displayed for the role itself
+      role_message: >-
         You are the TTA
 
         Kill everything in sight
-      # the amount of players that can be changed to this role when spawning
+      # the amount of players that can be changed to this role when spawning setting this to -1 will make the rest of the players this Subteam
       num_of_allowed_players: -1
     # String values of teams MUST be lowercase to define correctly. you can define Exiled teams too! this defines who cant hurt this team
     friendlys:
@@ -306,7 +193,6 @@ advanced_team_creation:
     requirements:
     - chi
     - scp
-    - serpentshand
     - goc
     - gru
     - mtf
@@ -318,7 +204,7 @@ advanced_team_creation:
     spawn_types:
     - NineTailedFox
     - ChaosInsurgency
-    # defines who wins at the end of the round if the Enemies perameter is accepted
+    # defines who wins at the end of the round if the Requirements perameter is accepted
     team_leaders: Anomalies
     # Makes MTF cassie messages when this team spawns set it to nothing if you dont want an MTF cassie message
     cassie_message_m_t_f_spawn: pitch_0.1 .g3 .g3 .g3 pitch_1 The Tactical Target Agent C has entered the facility bell_end
@@ -328,6 +214,10 @@ advanced_team_creation:
     cassie_message_chaos_announce_chance: 75
     # Sets where this team spawns
     spawn_location: SurfaceNuke
+    # makes it where if this team is the latest spawn it will spawn the assigned escapees to this team if they are defined in this config
+    escape_change:
+    - Scientist
+    - DClass
     color: red
     # the chance this team will spawn if its been selected
     chance: 50
@@ -351,24 +241,22 @@ advanced_team_creation:
       - Radio
       - Medkit
       - Medkit
-      # Define the ids for custom items to be used(already defined REMOVE THESE CUSTOM IDS IF YOU DONT HAVE BoogasCustomItems Installed. you will have to redefine these!)
-      custom_item_ids:
       - 0
       # Define ammo so that this class has this ammo
       ammo:
         Nato9: 450
       # Sets what this role is supposed to look like
       model_role: FacilityGuard
-      # sets the role name on the playerlist to easily define who you are
+      # sets the role name on the player to easily define who you are
       role_name: OPCF Commander
-      # What the Hint says for the role itself
-      role_hint: >-
+      # What message is displayed for the role itself
+      role_message: >-
         You are part of the branch of the NTF
 
         <color=blue>Operation Chaos Force</color>
 
         Kill everything you see and help the MTF
-      # the amount of players that can be changed to this role when spawning
+      # the amount of players that can be changed to this role when spawning setting this to -1 will make the rest of the players this Subteam
       num_of_allowed_players: 1
     -
     # Sets the Subclasses name
@@ -383,24 +271,22 @@ advanced_team_creation:
       - Radio
       - Medkit
       - Painkillers
-      # Define the ids for custom items to be used(already defined REMOVE THESE CUSTOM IDS IF YOU DONT HAVE BoogasCustomItems Installed. you will have to redefine these!)
-      custom_item_ids:
       - 0
       # Define ammo so that this class has this ammo
       ammo:
         Nato9: 450
       # Sets what this role is supposed to look like
       model_role: NtfLieutenant
-      # sets the role name on the playerlist to easily define who you are
+      # sets the role name on the player to easily define who you are
       role_name: OPCF Officer
-      # What the Hint says for the role itself
-      role_hint: >-
+      # What message is displayed for the role itself
+      role_message: >-
         You are part of the branch of the NTF
 
         <color=blue>Operation Chaos Force</color>
 
         Kill everything you see and help the MTF
-      # the amount of players that can be changed to this role when spawning
+      # the amount of players that can be changed to this role when spawning setting this to -1 will make the rest of the players this Subteam
       num_of_allowed_players: 2
     -
     # Sets the Subclasses name
@@ -414,24 +300,22 @@ advanced_team_creation:
       - Radio
       - Painkillers
       - GrenadeFlash
-      # Define the ids for custom items to be used(already defined REMOVE THESE CUSTOM IDS IF YOU DONT HAVE BoogasCustomItems Installed. you will have to redefine these!)
-      custom_item_ids:
       - 0
       # Define ammo so that this class has this ammo
       ammo:
         Nato9: 450
       # Sets what this role is supposed to look like
       model_role: NtfCadet
-      # sets the role name on the playerlist to easily define who you are
+      # sets the role name on the player to easily define who you are
       role_name: OPCF Cadet
-      # What the Hint says for the role itself
-      role_hint: >-
+      # What message is displayed for the role itself
+      role_message: >-
         You are part of the branch of the NTF
 
         <color=blue>Operation Chaos Force</color>
 
         Kill everything you see and help the MTF
-      # the amount of players that can be changed to this role when spawning
+      # the amount of players that can be changed to this role when spawning setting this to -1 will make the rest of the players this Subteam
       num_of_allowed_players: -1
     # String values of teams MUST be lowercase to define correctly. you can define Exiled teams too! this defines who cant hurt this team
     friendlys:
@@ -444,7 +328,6 @@ advanced_team_creation:
     requirements:
     - chi
     - scp
-    - serpentshand
     - goc
     - gru
     - cdp
@@ -453,7 +336,7 @@ advanced_team_creation:
     # Defines where this team can spawn by default it can spawn as both Chaos and NineTailedFox spawn locations
     spawn_types:
     - ChaosInsurgency
-    # defines who wins at the end of the round if the Enemies perameter is accepted
+    # defines who wins at the end of the round if the Requirements perameter is accepted
     team_leaders: FacilityForces
     # Makes MTF cassie messages when this team spawns set it to nothing if you dont want an MTF cassie message
     cassie_message_m_t_f_spawn: 
@@ -463,6 +346,10 @@ advanced_team_creation:
     cassie_message_chaos_announce_chance: 100
     # Sets where this team spawns
     spawn_location: Escape
+    # makes it where if this team is the latest spawn it will spawn the assigned escapees to this team if they are defined in this config
+    escape_change:
+    - Scientist
+    - DClass
     color: green
     # the chance this team will spawn if its been selected
     chance: 100
@@ -486,8 +373,6 @@ advanced_team_creation:
       - Medkit
       - WeaponManagerTablet
       - Radio
-      # Define the ids for custom items to be used(already defined REMOVE THESE CUSTOM IDS IF YOU DONT HAVE BoogasCustomItems Installed. you will have to redefine these!)
-      custom_item_ids:
       - 6
       # Define ammo so that this class has this ammo
       ammo:
@@ -495,11 +380,11 @@ advanced_team_creation:
         Nato762: 450
       # Sets what this role is supposed to look like
       model_role: ChaosInsurgency
-      # sets the role name on the playerlist to easily define who you are
+      # sets the role name on the player to easily define who you are
       role_name: AES Commander
-      # What the Hint says for the role itself
-      role_hint: You are to eliminate all scp subjects
-      # the amount of players that can be changed to this role when spawning
+      # What message is displayed for the role itself
+      role_message: You are to eliminate all scp subjects
+      # the amount of players that can be changed to this role when spawning setting this to -1 will make the rest of the players this Subteam
       num_of_allowed_players: 1
     -
     # Sets the Subclasses name
@@ -514,19 +399,17 @@ advanced_team_creation:
       - Medkit
       - WeaponManagerTablet
       - Radio
-      # Define the ids for custom items to be used(already defined REMOVE THESE CUSTOM IDS IF YOU DONT HAVE BoogasCustomItems Installed. you will have to redefine these!)
-      custom_item_ids: []
       # Define ammo so that this class has this ammo
       ammo:
         Nato9: 450
         Nato762: 450
       # Sets what this role is supposed to look like
       model_role: ChaosInsurgency
-      # sets the role name on the playerlist to easily define who you are
+      # sets the role name on the player to easily define who you are
       role_name: AES First Officer
-      # What the Hint says for the role itself
-      role_hint: You are to eliminate all scp subjects
-      # the amount of players that can be changed to this role when spawning
+      # What message is displayed for the role itself
+      role_message: You are to eliminate all scp subjects
+      # the amount of players that can be changed to this role when spawning setting this to -1 will make the rest of the players this Subteam
       num_of_allowed_players: 1
     -
     # Sets the Subclasses name
@@ -540,19 +423,17 @@ advanced_team_creation:
       - Medkit
       - Medkit
       - WeaponManagerTablet
-      # Define the ids for custom items to be used(already defined REMOVE THESE CUSTOM IDS IF YOU DONT HAVE BoogasCustomItems Installed. you will have to redefine these!)
-      custom_item_ids: []
       # Define ammo so that this class has this ammo
       ammo:
         Nato9: 450
         Nato762: 450
       # Sets what this role is supposed to look like
       model_role: ChaosInsurgency
-      # sets the role name on the playerlist to easily define who you are
+      # sets the role name on the player to easily define who you are
       role_name: AES Officer
-      # What the Hint says for the role itself
-      role_hint: You are to eliminate all scp subjects
-      # the amount of players that can be changed to this role when spawning
+      # What message is displayed for the role itself
+      role_message: You are to eliminate all scp subjects
+      # the amount of players that can be changed to this role when spawning setting this to -1 will make the rest of the players this Subteam
       num_of_allowed_players: 2
     -
     # Sets the Subclasses name
@@ -566,19 +447,17 @@ advanced_team_creation:
       - Medkit
       - WeaponManagerTablet
       - WeaponManagerTablet
-      # Define the ids for custom items to be used(already defined REMOVE THESE CUSTOM IDS IF YOU DONT HAVE BoogasCustomItems Installed. you will have to redefine these!)
-      custom_item_ids: []
       # Define ammo so that this class has this ammo
       ammo:
         Nato9: 450
         Nato762: 450
       # Sets what this role is supposed to look like
       model_role: ChaosInsurgency
-      # sets the role name on the playerlist to easily define who you are
+      # sets the role name on the player to easily define who you are
       role_name: AES rookie
-      # What the Hint says for the role itself
-      role_hint: You are to eliminate all scp subjects
-      # the amount of players that can be changed to this role when spawning
+      # What message is displayed for the role itself
+      role_message: You are to eliminate all scp subjects
+      # the amount of players that can be changed to this role when spawning setting this to -1 will make the rest of the players this Subteam
       num_of_allowed_players: -1
     # String values of teams MUST be lowercase to define correctly. you can define Exiled teams too! this defines who cant hurt this team
     friendlys:
@@ -595,12 +474,11 @@ advanced_team_creation:
     # String values of teams MUST be lowercase to define correctly and you can use Exiled teams too. this ends the round when none of these teams are in the round when this team is active(This is requirements due to the fact that You wouldnt want Scientist to win when MTF is here to try helping them escape. plus requirements are also for which teams are enemies and cant allow them to win)
     requirements:
     - scp
-    - serpentshand
     - tta
     # Defines where this team can spawn by default it can spawn as both Chaos and NineTailedFox spawn locations
     spawn_types:
     - NineTailedFox
-    # defines who wins at the end of the round if the Enemies perameter is accepted
+    # defines who wins at the end of the round if the Requirements perameter is accepted
     team_leaders: FacilityForces
     # Makes MTF cassie messages when this team spawns set it to nothing if you dont want an MTF cassie message
     cassie_message_m_t_f_spawn: cassie pitch_0.6 .g3 .g3 pitch_1 the arrival of the anomaly emergency squad {nato} {unit} has entered the facility. pitch_0.96 please escort2 all scpsubjects to surface zone. pitch_1 all scpsubjects need to be secured. please wait inside of your designated evacuation shelters until this emergency has been completed. there are {SCP} scpsubjects remaining.
@@ -610,6 +488,10 @@ advanced_team_creation:
     cassie_message_chaos_announce_chance: 0
     # Sets where this team spawns
     spawn_location: SCP106
+    # makes it where if this team is the latest spawn it will spawn the assigned escapees to this team if they are defined in this config
+    escape_change:
+    - Scientist
+    - DClass
     color: red
     # the chance this team will spawn if its been selected
     chance: 50
@@ -620,7 +502,7 @@ advanced_team_creation:
     friendlys:
     - opcf
     - mtf
-    - rtc
+    - rsc
     # String values MUST be lowercase to define correctly. this defines teams that if alive when this team wins will make the round a draw
     neutral:
     - aes
@@ -632,8 +514,8 @@ advanced_team_creation:
     - rsc
     - chi
     - cdp
-    - serpentshand
     - tta
+    team_leaders: Anomalies
   - active: true
     team: CHI
     # String values of teams MUST be lowercase to define correctly. you can define Exiled teams too! this defines who cant hurt this team
@@ -651,9 +533,9 @@ advanced_team_creation:
     - rsc
     - mtf
     - cdp
-    - serpentshand
     - tta
     - opcf
+    team_leaders: Anomalies
   - active: true
     team: CDP
     # String values of teams MUST be lowercase to define correctly. you can define Exiled teams too! this defines who cant hurt this team
@@ -670,9 +552,9 @@ advanced_team_creation:
     - scp
     - rsc
     - mtf
-    - serpentshand
     - tta
     - opcf
+    team_leaders: Anomalies
   - active: true
     team: RSC
     # String values of teams MUST be lowercase to define correctly. you can define Exiled teams too! this defines who cant hurt this team
@@ -691,27 +573,25 @@ advanced_team_creation:
     - rsc
     - mtf
     - cdp
-    - serpentshand
     - tta
     - opcf
+    team_leaders: Anomalies
   - active: true
     team: SCP
     # String values of teams MUST be lowercase to define correctly. you can define Exiled teams too! this defines who cant hurt this team
     friendlys:
     - scp
-    - serpentshand
     # String values MUST be lowercase to define correctly. this defines teams that if alive when this team wins will make the round a draw
     neutral: []
     # String values of teams MUST be lowercase to define correctly and you can use Exiled teams too. this ends the round when none of these teams are in the round when this team is active(This is requirements due to the fact that You wouldnt want Scientist to win when MTF is here to try helping them escape. plus requirements are also for which teams are enemies and cant allow them to win)
     requirements:
-    - scp
     - rsc
     - mtf
     - cdp
-    - serpentshand
     - tta
     - opcf
     - aes
     - goc
     - gru
+    team_leaders: Anomalies
 ```
