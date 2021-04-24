@@ -1,6 +1,6 @@
-RoleType List:
+**RoleType List**:
 
-```
+```cs
 ## SCPs
 Scp173
 Scp106
@@ -24,8 +24,8 @@ Spectator
 Tutorial
 ```
 
-ItemType List:
-```
+**ItemType List**:
+```cs
 ## Keycard Names:
 KeycardJanitor
 KeycardScientist
@@ -70,6 +70,7 @@ Disarmer
 
 [CustomItems int List](https://github.com/Exiled-Team/CustomItems#item-list)
 
+**Default Config:**
 
 ```yml
 
