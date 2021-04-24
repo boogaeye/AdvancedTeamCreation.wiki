@@ -69,6 +69,19 @@ Radio
 Disarmer
 ```
 
+**SpawnLocation List:**
+```cs
+Normal
+Escape
+SCP106
+SurfaceNuke
+SCP012
+SCP079
+SCP096
+SCP173
+Shelter
+```
+
 [**CustomItems int List**](https://github.com/Exiled-Team/CustomItems#item-list)
 
 **Default Config:**
