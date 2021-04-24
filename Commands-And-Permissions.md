@@ -1,3 +1,5 @@
+If you want to give all permissions, just use `ATC.*`
+
 ```yml
 Forceteam {team name} {subteam name} {Player Id}
 
