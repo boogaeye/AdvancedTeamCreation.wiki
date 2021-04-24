@@ -53,3 +53,11 @@ TeamReferencedEventArgs(Teams teams, bool isAllowed, bool forceTeam)
 //if isAllowed is false team reference will always be null(meaning that MTF or Chaos will spawn)
 //if forceTeam is true(thats if isAllowed is also true) it will allow the team to spawn under any condition
 ```
+
+AddingInventoryItems
+----
+The AddingInventoryItems event gets called when the plugin is adding the inventory items of a subclass to a player 
+
+```C#
+AddingInventoryItemsEventArgs(Player ply, Subteams subteam, bool isAllowed, bool forceTeam)
+```
