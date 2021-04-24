@@ -6,6 +6,8 @@ advanced_team_creation:
   is_enabled: true
   # if this is true then it will allow one player to be alive in the round when someone kills themselves(This is basically to give them another chance before ending the game)
   allow1_player: false
+  team_kill_broadcast: You got teamkilled report this to the admins if you dont think its an accident
+  killed_by_nonfriendly_player: You didnt get team killed you where probably killed by someone who looks like you but isnt
   # allows friendly teams to hurt eachother no matter what hurts them
   friendly_fire: false
   # If enabled the RoleHint message will be displayed as a hint, else as a broadcast
