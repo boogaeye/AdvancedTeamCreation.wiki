@@ -25,6 +25,7 @@ Tutorial
 ```
 
 **ItemType List**:
+
 ```cs
 ## Keycard Names:
 KeycardJanitor
@@ -68,7 +69,7 @@ Radio
 Disarmer
 ```
 
-[CustomItems int List](https://github.com/Exiled-Team/CustomItems#item-list)
+[**CustomItems int List**](https://github.com/Exiled-Team/CustomItems#item-list)
 
 **Default Config:**
 
