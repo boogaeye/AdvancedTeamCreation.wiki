@@ -23,6 +23,13 @@ ClassD
 Spectator
 Tutorial
 ```
+**Advanced Team Creation Plugin Team Conversions**:
+
+```cs
+UIU: "uiu"
+Serpents Hand: "serpentshand"
+```
+
 
 **ItemType List**:
 
