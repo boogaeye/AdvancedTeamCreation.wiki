@@ -1,6 +1,6 @@
 **SpawnLocation List:**
 ---
-```cs
+```yml
 Normal
 Escape
 SCP106
