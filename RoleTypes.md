@@ -1,6 +1,6 @@
 **RoleType List**:
 ---
-```cs
+```yml
 ## SCPs
 Scp173
 Scp106
