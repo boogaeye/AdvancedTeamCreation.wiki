@@ -4,6 +4,7 @@
 - [Commands](https://github.com/boogaeye/AdvancedTeamCreation/wiki/Remote-Admin-Commands)
 - Types
   > [SpawnTypes](https://github.com/boogaeye/AdvancedTeamCreation/wiki/AbilityTypes)
+
   > [ItemTypes](https://github.com/boogaeye/AdvancedTeamCreation/wiki/ItemTypes)
   > [RoleTypes](https://github.com/boogaeye/AdvancedTeamCreation/wiki/RoleTypes)
 
