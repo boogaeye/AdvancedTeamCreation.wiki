@@ -1,36 +1,36 @@
 How to get Advanced Team Creation Events
 ----
 ```C#
-using TeamsEXILED.Events;
+using TeamsEXILED.API;
 
 class PluginName
 {
      public override void OnEnabled()
      {
-          Events.EventArgs.SetTeam += EventHandlers.OnTeamSpawn;
+          TeamEvents.SettingPlayerTeam += EventHandlers.OnSettingPlayerTeam;
      }
 
      // It works like how EXILED events do just using this plugins events
      public override void OnDisabled()
      {
-          Events.EventArgs.SetTeam -= EventHandlers.OnTeamSpawn;
+          TeamEvents.SettingPlayerTeam -= EventHandlers.OnSettingPlayerTeam;
      }
 }
 ```
 
 now what events are there?
 ----
-SetTeam
+SettingPlayerTeam
 ----
 
-The SetTeam event gets called when a player gets their team set.
+The SettingPlayerTeam event gets called when a player is being set an advancedteam.
 
-The arguments for the SetTeamEventArgs are
+The arguments for the SettingPlayerTeam are
 ```C#
-SetTeamEventArgs(string team, string subclass, Player player, bool isAllowed)
+SettingPlayerTeamEventArgs(Teams team, Subteams subclass, Player player, bool isAllowed = true, bool keepItems = false)
 ```
 
-you can also set the team, subclass, and isAllowed values to fit your needs for any plugin making
+you can also set the team, subclass, isAllowed and keepitems values to fit your needs for any plugin making
 
 CreatingTeam
 ----
@@ -47,18 +47,18 @@ CreatingTeamEventArgs(Teams team)
 
 ReferencingTeam
 ----
-The ReferencingTeam events gets called when a Team is about to spawn(even includes MTF and Chaos though it gives references to many stuff)
+The ReferencingTeam events gets called when a Team is about to spawn (even includes MTF and Chaos though it gives references to many stuff)
 
 ```C#
-TeamReferencedEventArgs(Teams teams, bool isAllowed, bool forceTeam)
-//if isAllowed is false team reference will always be null(meaning that MTF or Chaos will spawn)
-//if forceTeam is true(thats if isAllowed is also true) it will allow the team to spawn under any condition
+ReferencingTeamEventArgs(Teams teams, Respawning.SpawnableTeamType spawnableTeam, bool isAllowed = true, bool forceTeam = false)
+// if isAllowed is false team reference will always be null (meaning that MTF, Chaos, or another plugin team, like UIU will spawn)
+// if forceTeam is true (thats if isAllowed is also true) it will allow the team to spawn under any condition
 ```
 
 AddingInventoryItems
 ----
-The AddingInventoryItems event gets called when the plugin is adding the inventory items of a subclass to a player 
+The AddingInventoryItems event gets called when the plugin is adding the inventory items of a subclass to a player
 
 ```C#
-AddingInventoryItemsEventArgs(Player ply, Subteams subteam, bool isAllowed, bool forceTeam)
+AddingInventoryItemsEventArgs(Player ply, Subteams subteam, bool isAllowed = true, bool forceTeam = false, bool keepInv = false)
 ```
