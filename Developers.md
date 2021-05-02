@@ -9,7 +9,8 @@ class PluginName
      {
           Events.EventArgs.SetTeam += EventHandlers.OnTeamSpawn;
      }
-     //It works like how EXILED events do just using this plugins events
+
+     // It works like how EXILED events do just using this plugins events
      public override void OnDisabled()
      {
           Events.EventArgs.SetTeam -= EventHandlers.OnTeamSpawn;
