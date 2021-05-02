@@ -1,4 +1,4 @@
-# - [Home](https://github.com/boogaeye/AdvancedTeamCreation/wiki)
+# [Home](https://github.com/boogaeye/AdvancedTeamCreation/wiki)
 - [FAQ](https://github.com/boogaeye/AdvancedTeamCreation/wiki/FAQ)
 - [Creating Teams](https://github.com/boogaeye/AdvancedTeamCreation/wiki/Making-Classes)
 - [Commands](https://github.com/boogaeye/AdvancedTeamCreation/wiki/Remote-Admin-Commands)
