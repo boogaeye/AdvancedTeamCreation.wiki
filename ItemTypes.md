@@ -1,6 +1,6 @@
 **ItemType List**:
 ---
-```cs
+```yml
 ## Keycard Names:
 KeycardJanitor
 KeycardScientist
