@@ -4,3 +4,8 @@ Here will be the most frequently asked questions.
 - A: Check [this](https://github.com/Exiled-Team/CustomItems#item-list) and add the ItemID to the inventory array.
 
 ***
+
+- Q: **What are the names of the UIU and SerpentHands teams?**
+- A: UIU name is uiu and SerpentHands name is serpenthands.
+
+***
