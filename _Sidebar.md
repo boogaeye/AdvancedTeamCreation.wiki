@@ -6,6 +6,7 @@
   > [SpawnTypes](https://github.com/boogaeye/AdvancedTeamCreation/wiki/AbilityTypes)
 
   > [ItemTypes](https://github.com/boogaeye/AdvancedTeamCreation/wiki/ItemTypes)
+
   > [RoleTypes](https://github.com/boogaeye/AdvancedTeamCreation/wiki/RoleTypes)
 
 - Developers
