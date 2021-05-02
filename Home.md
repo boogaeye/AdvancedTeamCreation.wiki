@@ -1,1 +1,1 @@
-Welcome to the AdvancedTeamSpawning wiki!
+                                         Welcome to the AdvancedTeamSpawning wiki!
