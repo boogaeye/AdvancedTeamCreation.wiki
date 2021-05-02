@@ -64,3 +64,4 @@ AddingInventoryItemsEventArgs(Player ply, Subteams subteam, bool isAllowed = tru
 ```
 
 **There are more tools, check out the API for yourself.**
+***
