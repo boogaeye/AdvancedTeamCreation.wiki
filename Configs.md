@@ -26,8 +26,8 @@ Tutorial
 **Advanced Team Creation Plugin Team Conversions**:
 
 ```
-UIU: "uiu"
-Serpents Hand: "serpentshand"
+UIU Name: uiu
+Serpents Hands Name: serpentshand
 ```
 
 
