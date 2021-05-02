@@ -1,9 +1,9 @@
 # [Home](https://github.com/boogaeye/AdvancedTeamCreation/wiki)
 - [FAQ](https://github.com/boogaeye/AdvancedTeamCreation/wiki/FAQ)
-- [Creating Teams](https://github.com/boogaeye/AdvancedTeamCreation/wiki/Making-Classes)
-- [Commands](https://github.com/boogaeye/AdvancedTeamCreation/wiki/Remote-Admin-Commands)
+- [Creating Teams](https://github.com/boogaeye/AdvancedTeamCreation/wiki/Teams)
+- [Commands](https://github.com/boogaeye/AdvancedTeamCreation/wiki/Commands)
 - Types
-  > [SpawnTypes](https://github.com/boogaeye/AdvancedTeamCreation/wiki/AbilityTypes)
+  > [SpawnTypes](https://github.com/boogaeye/AdvancedTeamCreation/wiki/SpawnTypes)
 
   > [ItemTypes](https://github.com/boogaeye/AdvancedTeamCreation/wiki/ItemTypes)
 
