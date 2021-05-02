@@ -1,6 +1,6 @@
 
 
-### [**CONFIGS**](https://github.com/boogaeye/AdvancedTeamCreation/wiki/Configs)
+###                               [**CONFIGS**](https://github.com/boogaeye/AdvancedTeamCreation/wiki/Configs)
 
 ### [**COMMANDS AND PERMISSIONS**](https://github.com/boogaeye/AdvancedTeamCreation/wiki/Commands-And-Permissions)
 
