@@ -62,3 +62,5 @@ The AddingInventoryItems event gets called when the plugin is adding the invento
 ```C#
 AddingInventoryItemsEventArgs(Player ply, Subteams subteam, bool isAllowed = true, bool forceTeam = false, bool keepInv = false)
 ```
+
+**There are more tools, check out the API for yourself.**
