@@ -7,3 +7,5 @@ Then open it ,change the content, save it, and its done.
 You can take as model the [example config](https://github.com/boogaeye/AdvancedTeamCreation/wiki#team-cfg-example).
 
 The first time you run the plugin defaults teams will be created.
+
+Work in progress...
