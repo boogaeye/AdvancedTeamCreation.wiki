@@ -1,7 +1,7 @@
 How to get Advanced Team Creation Events
 ----
 ```C#
-using TeamsEXILED.API;
+using AdvancedTeamCreation.API;
 
 class PluginName
 {
