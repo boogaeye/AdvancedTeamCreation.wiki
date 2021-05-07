@@ -6,6 +6,6 @@ Here will be the most frequently asked questions.
 ***
 
 - Q: **What are the names of the UIU and SerpentHands teams?**
-- A: UIU name is uiu and SerpentHands name is serpenthands.
+- A: the UIU name is uiu and the Serpents Hand's name is serpenthands.
 
 ***
